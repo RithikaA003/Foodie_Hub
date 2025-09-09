@@ -1,0 +1,55 @@
+.order-details-container {
+  max-width: 500px;
+  margin: 3rem auto;
+  padding: 20px;
+  background: transparent;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  font-family: 'Segoe UI', sans-serif;
+  text-align: left;
+}
+
+.order-details-container h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+.order-details-container p {
+  margin: 10px 0;
+  font-size: 16px;
+  color: #444;
+}
+
+.order-details-container strong {
+  color: #000;
+}
+
+.order-details-container button {
+  display: block;
+  width: 100%;
+  margin-top: 25px;
+  padding: 12px;
+  background: #28a745;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.order-details-container button:hover {
+  background: #218838;
+}
+.order-items-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+.order-items-list li {
+  padding: 6px 0;
+  border-bottom: 1px solid #ddd;
+}

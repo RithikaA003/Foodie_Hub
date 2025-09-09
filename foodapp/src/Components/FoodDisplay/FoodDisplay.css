@@ -1,0 +1,21 @@
+.food-display {
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.food-display h3 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 30px;
+  color: #9a9797;
+  text-align: center;
+}
+
+.food-display-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 40px; /* Adds space between each card */
+  justify-content: center;
+  padding: 0 10px;
+}

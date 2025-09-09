@@ -1,0 +1,42 @@
+.place-order-container {
+  max-width: 400px;
+  margin: 100px auto;
+  padding: 24px;
+  background: transparent;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.place-order-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.place-order-container input {
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: border-color 0.3s ease;
+}
+
+.place-order-container input:focus {
+  border-color: #ff6347;
+  outline: none;
+}
+
+.place-order-container button {
+  padding: 10px 16px;
+  background-color: #ff6347;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.place-order-container button:hover {
+  background-color: #e5533d;
+}
